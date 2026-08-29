@@ -1,0 +1,23 @@
+{
+  "data_type": "synthetic",
+  "seed": 20250830,
+  "customers": 7043,
+  "overall_churn_rate": 0.283686,
+  "contract_churn_rates": {
+    "Month-to-month": 0.376905,
+    "One year": 0.19886,
+    "Two year": 0.134086
+  },
+  "internet_churn_rates": {
+    "DSL": 0.262094,
+    "Fiber optic": 0.326485,
+    "None": 0.220207
+  },
+  "tech_support_churn_rates": {
+    "No": 0.335896,
+    "No internet service": 0.220207,
+    "Yes": 0.242509
+  },
+  "under_6_month_share_of_churn": 0.115115,
+  "monthly_revenue_at_risk": 134997.74
+}
