@@ -1,24 +1,18 @@
-# Case study: prioritizing telecom retention work
+# Retention case notes
 
 ## Question
 
-Which customer segments show the strongest churn signals, and where should a retention team focus first?
+Which customer groups should a retention team investigate first?
 
-## Findings
+## Readout
 
-- Overall churn is **28.4%** in the synthetic dataset.
-- Month-to-month customers churn at **37.7%**, compared with **19.9%** for one-year and **13.4%** for two-year contracts.
-- Fiber-optic customers churn at **32.6%**, the highest rate among service types.
-- Customers without tech support churn at **33.6%**, compared with **24.3%** for customers with support.
-- Churned accounts represent **$134,997.74** in modeled monthly recurring revenue at risk.
+Month-to-month customers stand out at **37.7% churn**, well above the one-year and two-year groups. Fiber-optic customers show **32.6% churn**, while customers without tech support are at **33.6%**. Churned accounts represent **$134,997.74** in modeled monthly recurring revenue.
 
-## Recommended next steps
+## Proposed work
 
-- Test an annual-plan offer for high-value month-to-month customers before applying a blanket discount.
-- Break Fiber churn down by service incidents and geography; the association is a diagnostic signal, not proof that Fiber causes churn.
-- Include tech-support adoption in early lifecycle outreach and test the effect on retention.
-- Use the SQL high-risk list as an operational queue, then measure save rate and net revenue retained.
+- Test an annual-plan offer on high-value month-to-month accounts. Compare save rate and net revenue retained with a holdout group.
+- Split Fiber churn by service incidents, geography and tenure before changing the offer.
+- Add tech-support adoption to early-lifecycle outreach and measure its effect.
+- Use the SQL high-risk list as the weekly call queue, ranked by monthly revenue.
 
-## Limitation
-
-The dataset is synthetic and deliberately encodes several risk relationships. It is useful for checking the analysis design, but it is not evidence about a real telecom provider.
+Before launch, I would add offer cost, acquisition cost, service history and recent complaint data to the model.

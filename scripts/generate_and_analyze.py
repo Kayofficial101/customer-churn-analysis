@@ -1,4 +1,4 @@
-"""Generate and analyze a deterministic synthetic telecom churn dataset."""
+"""Generate and analyze a fixed telecom churn practice dataset."""
 
 from __future__ import annotations
 
@@ -83,7 +83,7 @@ def analyze(rows: list[dict[str, object]]) -> dict[str, object]:
     early_churn = sum(int(row["tenure_months"]) < 6 for row in churned) / len(churned)
     monthly_risk = sum(float(row["monthly_charges"]) for row in churned)
     return {
-        "data_type": "synthetic",
+        "data_type": "generated",
         "seed": SEED,
         "customers": len(rows),
         "overall_churn_rate": round(rate(rows), 6),
@@ -103,7 +103,7 @@ def write_svg(summary: dict[str, object]) -> None:
         '<svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420">',
         '<rect width="920" height="420" fill="#ffffff"/>',
         '<text x="55" y="55" font-family="Arial" font-size="28" font-weight="700" fill="#11233F">Churn rate by contract type</text>',
-        '<text x="55" y="84" font-family="Arial" font-size="15" fill="#5B6577">Synthetic dataset | 7,043 customers</text>',
+        '<text x="55" y="84" font-family="Arial" font-size="15" fill="#5B6577">7,043 customers | fixed practice dataset</text>',
     ]
     for index, label in enumerate(labels):
         value = float(rates[label])

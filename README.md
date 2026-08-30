@@ -1,42 +1,33 @@
-# Telecom Customer Churn Analysis
+# Telecom customer churn analysis
 
-I built this **Python + SQL** case around 7,043 synthetic customer records. It turns churn indicators into a retention queue while keeping findings, recommendations and limitations separate.
+A Python and SQL analysis of 7,043 customer records, built to turn churn patterns into a retention worklist.
 
-> Data note: all records are synthetic. No employer or customer data is used.
+> Data note: the customer records are generated for this project.
 
 ![Churn rate by contract](visuals/churn_by_contract.svg)
 
-## Start here
+## Findings
 
-- [Read the case study](CASE_STUDY.md)
-- [Review the analysis script](scripts/generate_and_analyze.py)
-- [Inspect the SQL](sql/churn_queries.sql)
-- [Check the data dictionary](DATA_DICTIONARY.md)
+- Overall churn: **28.4%**
+- Month-to-month churn: **37.7%**, compared with **19.9%** on one-year contracts and **13.4%** on two-year contracts
+- Fiber-optic churn: **32.6%**
+- Churn without tech support: **33.6%**, compared with **24.3%** with support
+- Modeled monthly recurring revenue at risk: **$134,997.74**
 
-## Headline findings
+I would first test an annual-plan offer among high-value month-to-month accounts. Fiber and tech-support patterns need service-incident and experiment data before they can be treated as causes.
 
-- **28.4%** overall churn rate
-- **37.7%** churn for month-to-month contracts versus **19.9%** for one-year and **13.4%** for two-year contracts
-- **32.6%** churn among Fiber-optic customers
-- **33.6%** churn without tech support versus **24.3%** with support
-- **$134,997.74** in modeled monthly recurring revenue at risk
+## Files
 
-These are prioritization signals, not causal claims. A real retention decision would also need offer cost, service incidents, customer-acquisition cost and controlled experiment results.
+- [Case notes](CASE_STUDY.md)
+- [Python analysis](scripts/generate_and_analyze.py)
+- [SQL queries](sql/churn_queries.sql)
+- [Data dictionary](DATA_DICTIONARY.md)
+- [Source records](data/telecom_churn.csv)
 
-## Repository map
-
-| Path | Purpose |
-|---|---|
-| `data/telecom_churn.csv` | 7,043-row source dataset |
-| `scripts/generate_and_analyze.py` | Data generation, KPI calculation and SVG output |
-| `outputs/summary.json` | Machine-readable reconciliation of headline metrics |
-| `sql/churn_queries.sql` | Segmentation, revenue-at-risk, retention queue and QA queries |
-| `CASE_STUDY.md` | Business interpretation, recommendations and limitations |
-
-## Reproduce
+## Rebuild
 
 ```bash
 python scripts/generate_and_analyze.py
 ```
 
-The script uses only Python's standard library and a fixed seed, so the output is portable and repeatable.
+The script uses Python's standard library and a fixed seed.

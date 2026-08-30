@@ -1,5 +1,5 @@
 {
-  "data_type": "synthetic",
+  "data_type": "generated",
   "seed": 20250830,
   "customers": 7043,
   "overall_churn_rate": 0.283686,
