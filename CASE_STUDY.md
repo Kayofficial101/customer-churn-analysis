@@ -21,4 +21,4 @@ Which customer segments show the strongest churn signals, and where should a ret
 
 ## Limitation
 
-The dataset is synthetic and deliberately encodes several risk relationships. It demonstrates analysis design and reproducibility; it is not evidence about a real telecom provider.
+The dataset is synthetic and deliberately encodes several risk relationships. It is useful for checking the analysis design, but it is not evidence about a real telecom provider.

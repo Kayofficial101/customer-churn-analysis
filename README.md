@@ -1,6 +1,6 @@
 # Telecom Customer Churn Analysis
 
-A reproducible **Python + SQL** case study using 7,043 deterministic synthetic customer records. The project turns churn indicators into a prioritized retention workflow and keeps the findings, recommendations and limitations separate.
+I built this **Python + SQL** case around 7,043 synthetic customer records. It turns churn indicators into a retention queue while keeping findings, recommendations and limitations separate.
 
 > Data note: all records are synthetic. No employer or customer data is used.
 

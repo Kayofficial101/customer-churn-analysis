@@ -103,7 +103,7 @@ def write_svg(summary: dict[str, object]) -> None:
         '<svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420">',
         '<rect width="920" height="420" fill="#ffffff"/>',
         '<text x="55" y="55" font-family="Arial" font-size="28" font-weight="700" fill="#11233F">Churn rate by contract type</text>',
-        '<text x="55" y="84" font-family="Arial" font-size="15" fill="#5B6577">Synthetic portfolio dataset · 7,043 customers</text>',
+        '<text x="55" y="84" font-family="Arial" font-size="15" fill="#5B6577">Synthetic dataset | 7,043 customers</text>',
     ]
     for index, label in enumerate(labels):
         value = float(rates[label])
