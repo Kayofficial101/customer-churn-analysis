@@ -69,7 +69,8 @@ ORDER BY monthly_charges DESC;
 
 -- 7. Data-quality checks.
 SELECT
-    COUNT(*) - COUNT(DISTINCT customer_id) AS duplicate_customer_ids,
+    COUNT(customer_id) - COUNT(DISTINCT customer_id) AS duplicate_customer_ids,
     COUNT(*) FILTER (WHERE monthly_charges < 0) AS negative_monthly_charges,
-    COUNT(*) FILTER (WHERE churn NOT IN ('Yes', 'No')) AS invalid_churn_values
+    COUNT(*) FILTER (WHERE churn IS NULL OR churn NOT IN ('Yes', 'No')) AS invalid_churn_values,
+    COUNT(*) FILTER (WHERE customer_id IS NULL) AS missing_customer_ids
 FROM customers;
